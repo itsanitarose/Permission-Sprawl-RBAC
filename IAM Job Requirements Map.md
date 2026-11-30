@@ -16,10 +16,6 @@ This map links IAM Analyst job requirements to the work completed in this case s
 
 <br>
 
-## 🔍 Areas of Interest
-
-- **Non-Human Identity Management:** Service accounts, ownership and credential management.
-- **AI Agent Security:** Agent identities, permissions and access controls.
 
 ---
 
